@@ -1,0 +1,95 @@
+enum Invented {
+    static let root = """
+        -----BEGIN CERTIFICATE-----
+        MIIC+jCCAeKgAwIBAgIUOJ3OZzPZwINgoqzeilGAsW+2an0wDQYJKoZIhvcNAQEL
+        BQAwFDESMBAGA1UEAwwJVGVzdCBSb290MCAXDTI2MTIyODE1NDI1OFoYDzIxMjYx
+        MjA0MTU0MjU4WjAUMRIwEAYDVQQDDAlUZXN0IFJvb3QwggEiMA0GCSqGSIb3DQEB
+        AQUAA4IBDwAwggEKAoIBAQCoO+xcnpQ+k6+edWndqWwzYEOwL0nkvvwS3SKG1eU/
+        He/6P9hzJC56Xnc3RUKwHlYe90b1bCNkF8VHsuwwPx6sh1Oja3D52fV0ITiUVDL6
+        baxJPmB3KsySi7cGTccQOD5vjo6+u+jGHZYhJtm2TQI5MgxQqaSVdwiRYe6jaDEJ
+        tAIGu2t1cKBtCl6PECXL5NlhYTTe5A5kJ2dKMb3Ijr5EY6NxMWAcD62Vng5tNt14
+        nD6Pa5/ieYAH8/HxdDqWPtLgnyq7mGMV5ndNw59AWJ4MVZBx9CeCWL2D6621Z4Oe
+        3GpJ23KJGkElOVUBPp5DwyG37rzPi7lOuKPkTpaItZMxAgMBAAGjQjBAMA8GA1Ud
+        EwEB/wQFMAMBAf8wDgYDVR0PAQH/BAQDAgEGMB0GA1UdDgQWBBRgWjhnUZSFr4B5
+        /Zb82KIX9WdztTANBgkqhkiG9w0BAQsFAAOCAQEAIRU9x46/uI/nmAMlwI8JJsb/
+        y2LlrzzAgSkfYk+q92NOYTsfSz9njYbp5aO9gebH2eS+xwvjJvgKjHjYuiNq3eWa
+        8kM32uPrv2ELbJy/FRY4upDp2KaYgQ4RVfay0sxH6mAmqXKUuo3aH7Q4OU0MIeCS
+        yVRscAXdOUQZ5s3yiN74JcW1Pwi8LoyssSYCI0qjfVYNLjNyK/9/j/Ls6idqhOu7
+        Zww68o0R3CBC3kOZiid5pvfjGzdPG0I+ks6zT15qlCP/Wzz1f4HQoL2zY2OpmFLg
+        RjTQGVsBkhQ5GRgQeU/4ufpMyc/qp+fJILugzPHavCM8tjb2P0iBe2UXL/6Vyg==
+        -----END CERTIFICATE-----
+        """
+
+    static let leaf = """
+        -----BEGIN CERTIFICATE-----
+        MIIDlDCCAnygAwIBAgIBAzANBgkqhkiG9w0BAQsFADAcMRowGAYDVQQDDBFUZXN0
+        IEludGVybWVkaWF0ZTAgFw0yNjEyMjgxNTQyNThaGA8yMTI2MTIwNDE1NDI1OFow
+        HDEaMBgGA1UEAwwRc25zLmFtYXpvbmF3cy5jb20wggEiMA0GCSqGSIb3DQEBAQUA
+        A4IBDwAwggEKAoIBAQCM5lW2Dx5Z3v87ZOutdk4lftgOFAjUzwzi0rX5UW6aSEfn
+        ziW+waBT4kxfVWtuEB015Yl/sguGSpe6TGd38afxF7l3TsJ1mj9WBFdyKSTfXuzy
+        9EFmSF/jUkqd1bpa2jxa9era53p23+ahxBKVHB8wZ4Wn920IUwhVHXjY41JwFIZO
+        Cqk9E4JjQ5LkmxVFEq4j8a2YudUYnc4qRRIn4x6CkN6mYfmWsQyOtvvPQ2KeENjW
+        xORaI2g/tvJ5+JACQzxjbr/4m402LvbVOC3MGZnq3FAq3CiNBLd9eQQ39K+4+cob
+        U5XoGVuUk4U8kE/0mUX37HOcpVdxHYtBc9pPvNdzAgMBAAGjgd4wgdswDAYDVR0T
+        AQH/BAIwADAOBgNVHQ8BAf8EBAMCBaAwEwYDVR0lBAwwCgYIKwYBBQUHAwEwHAYD
+        VR0RBBUwE4IRc25zLmFtYXpvbmF3cy5jb20wHwYDVR0jBBgwFoAUl0jp0gGXAwMF
+        x24A0Hs7wmdXAkwwSAYIKwYBBQUHAQEEPDA6MDgGCCsGAQUFBzAChixodHRwOi8v
+        Y2VydGlmaWNhdGVzLmludmFsaWQvaW50ZXJtZWRpYXRlLmRlcjAdBgNVHQ4EFgQU
+        BW8Ikvq1o9mjoYXXbjrV/ZomilswDQYJKoZIhvcNAQELBQADggEBAHNVZOxQDv6E
+        2rrL0WiRaFP4i5+Gmv0hhYAygtZlk+OYv1H8Vjf4deaH79DoSD0yV2Y6tEbOf52O
+        8QJQ4fkF6KRQdWegZ3c7H/RnTMJu8LsCBx6e8QacJs8egU7JDJbUKyRYxB0uWa8Q
+        i9YoMEsOOOGJZnENQ7B0jrANMzNo3jm+dwFG68Kvj/pfr4nQOF/9wWp8mAZE9H3d
+        akVoi9qvW9UB2i+0RyWitjcjkkh3NKCYElYteHYbP48e5Wd/fcZa8KMwMfs0oQKH
+        FVXgTL7Sg97hUt5YEtyWUY7r+d3l42MCwwuhScKHtiztanePAZSaPaHROXCr2015
+        UGfZpGZbkno=
+        -----END CERTIFICATE-----
+        """
+
+    static let intermediate = """
+        MIIDEzCCAfugAwIBAgIBAjANBgkqhkiG9w0BAQsFADAUMRIwEAYDVQQDDAlUZXN0
+        IFJvb3QwIBcNMjYxMjI4MTU0MjU4WhgPMjEyNjEyMDQxNTQyNThaMBwxGjAYBgNV
+        BAMMEVRlc3QgSW50ZXJtZWRpYXRlMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIB
+        CgKCAQEAsQLo3aVwJAcVf3Vb1V6G70hvq1KC0+ABsMavvwZGGuzMT+p7S5hIw2oF
+        l5tOnkiz46jDOanNeXQXCKdCcSp/7YNjyyX4TQ98GDLiOXdkmbFHYuPB7uJpYO7L
+        7jw8leqLwatXW1OH/+yG7VOMdgenm1fRMNMIw3HgOmUl42sMMJnyLMucO+5mmwan
+        +ykLR1+mY06QOzCF3T1uErynwTZHjmBmp9eyu3ZvriY8tHOzJqaiuBrvatY5RRAe
+        qwNvS6PTpBSu+72ltsFTk+L4twrByVHAkh9Djd2+2ztLqsnjzNt0Veuva2qXto5J
+        I/FHEd9aoXnvumFkHd9wznvzBSMY8QIDAQABo2YwZDASBgNVHRMBAf8ECDAGAQH/
+        AgEAMA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQUl0jp0gGXAwMFx24A0Hs7wmdX
+        AkwwHwYDVR0jBBgwFoAUYFo4Z1GUha+Aef2W/NiiF/Vnc7UwDQYJKoZIhvcNAQEL
+        BQADggEBADxsmNUKEeZIvIymH6Pnlp5ceV98n9HTcUmDFL71Cl6xwSG9uuiV+bPk
+        LKLjNdjBDwEmkXgy0TVMW6S03yczuKLk4yOpdPuUr1jIIYXMKskNcwYDmwVJG/VC
+        OPy1OZyN2MLlXpHDls6GVTn8RowWKJELH0xiJoixwQVBBwHfrp2cuxU7je8Wnnmo
+        JQfa6Riw78EpuDNe7YKUMffAS0OoDcfQB6guJqXhandLu9qfz+tYKFX+XY5NLZ+u
+        YSyI7lPQ3UIS6dwhYdSOH5sK8clwK3ET8fviHr1opI3Lk9yPabWVkuyASnhadYaw
+        X1S6YeGbp9s8PZnwsaM0wJj8C22Lfc4=
+        """
+
+    static let key = """
+        MIIEogIBAAKCAQEAjOZVtg8eWd7/O2TrrXZOJX7YDhQI1M8M4tK1+VFumkhH584l
+        vsGgU+JMX1VrbhAdNeWJf7ILhkqXukxnd/Gn8Re5d07CdZo/VgRXcikk317s8vRB
+        Zkhf41JKndW6Wto8WvXq2ud6dt/mocQSlRwfMGeFp/dtCFMIVR142ONScBSGTgqp
+        PROCY0OS5JsVRRKuI/GtmLnVGJ3OKkUSJ+MegpDepmH5lrEMjrb7z0NinhDY1sTk
+        WiNoP7byefiQAkM8Y26/+JuNNi721TgtzBmZ6txQKtwojQS3fXkEN/SvuPnKG1OV
+        6BlblJOFPJBP9JlF9+xznKVXcR2LQXPaT7zXcwIDAQABAoIBAAGyA9FvRkdcRUOm
+        QzjZ9dtUf/dP+K/Nso6RSDYeom80PSlBdAmsIZ9zDjOgmlpR0r8DRlRFTeLEWdy9
+        JXhuSRlSH8JSCW4cQZkggfX/+wYr5RciuUIoqn60BaQb+a1+Li4FcKKRqwnZ/rNK
+        dByAV9aWaEwohyULo94G451dDJV1ycORcjq+vf9KZCB/CsTsKJp71qitDuXQq9Qx
+        iyke0shY5CbCAH7wOsZ19NvyVaqYxSExL/fY08EdrQWZ5AVor30Zx6UjQ7T8puCA
+        1tkIBMI3iy9y2zgLQgwc9O0Umegy/1jsQtuN+j7J3ryUr3izkkjUG4/6OlD5rkqu
+        RjA/QoECgYEAvre+D0I/5w+vQz+Lrve/c4bdBS5HK1KFUFcnR41gA8bN4nosOc5t
+        VfuusgE2JJv1ODJ+ruMxfV5fCChrgN1RuFq+QDX/Z4iOS/zmi4z51IaO1HIzwoPo
+        c4fF9kx8t9m03WtPEQB1yW8ov9MWSMHhutuuyipgfW8F/w7Yxv82EkUCgYEAvSEh
+        Km2GkNWt6imYulkstGBGvrH1xQnCn9zfq6/CBdrY5gaYT24+VWw1llurg0Vl61IV
+        max74Pldtsv3wXVo4GSpBa1CdV1fOjz0uEVtqNcIk2wfXslrWsu6IyX20BlpD2c9
+        ioelZe6nrcyKJng4zNXmKTu0hjtqJpuayxNlOlcCgYAoi83HVrFZQVdkd6UNvLQi
+        LoDcshsFVdTr4KuEJcVM6D4rMQgn/f/2sLxSMbm+DL4UhX+zVK/X1HFlvZolWmge
+        RoR+CDzVWQ3Pj+O/tWgDy9ufxOvGJd8MeMgYdehp+cne7QpxNeTUv2ItbgYlz7pa
+        zIubhWjgIfNnZ1Ok8use9QKBgD8lJYad5NTMkvFgi/6DsXpTvqsCjbUIqjNnskIH
+        P3dm9w3t28KBY0xwAYA/AQemDv4/fLi/LukROOnENecghTCOSyR7EXpP/3BZU7eG
+        brN1gAaAjgS+qRo6dN4xWbNnGH2tEY4D9gQPZ2qOpP1tHEG/lMXlikNa6PkU8Nym
+        kCCnAoGAWfK5zVUUL1dsoC/bjP7CZgk5ZXoFxYDpKIUqou+X1Plel3LvJysrwv5M
+        Mk3eMr76oTwUnY7zbBRdmzVlhzAyhrPJctGcT1YJFsnfyXBGXk2BUm056dmtg7nX
+        0iPw5bLhrxSEbfFbedrZAyhwyBtjFyEV4vb0/e3Q8paToOuIZc0=
+        """
+}
