@@ -31,6 +31,7 @@ let package = Package(
         .package(url: "https://github.com/rule-codes/iso-8824-1", branch: "main"),
         .package(url: "https://github.com/rule-codes/iso-8825-1", branch: "main"),
         .package(url: "https://github.com/rule-codes/json", branch: "main", traits: ["Macros"]),
+        .package(url: "https://github.com/rule-codes/product", branch: "main", traits: ["Macro"]),
         .package(url: "https://github.com/rule-codes/tls", branch: "main"),
     ],
     targets: [
@@ -54,6 +55,7 @@ let package = Package(
                 .product(name: "ISO 8825-1", package: "iso-8825-1"),
                 .product(name: "JSON", package: "json"),
                 .product(name: "JSON Macros", package: "json"),
+                .product(name: "Product Macro", package: "product"),
                 .product(name: "TLS", package: "tls"),
             ]
         ),

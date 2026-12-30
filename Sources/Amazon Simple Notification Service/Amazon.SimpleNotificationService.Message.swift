@@ -1,9 +1,11 @@
 import Coder_Macros
 public import JSON
 public import JSON_Macros
+public import Product_Macro
 
 extension Amazon.SimpleNotificationService {
     @Coded(nulls: .omitted)
+    @Memberwise
     public struct Message: Hashable, Sendable, JSON.Coded {
         @Named("Type")
         public var kind: Kind
@@ -12,51 +14,23 @@ extension Amazon.SimpleNotificationService {
         @Named("TopicArn")
         public var topic: String
         @Named("Subject")
-        public var subject: String?
+        public var subject: String? = nil
         @Named("Message")
         public var body: String
         @Named("Timestamp")
         public var timestamp: Timestamp
         @Named("Token")
-        public var token: String?
+        public var token: String? = nil
         @Named("SubscribeURL")
-        public var subscribe: String?
+        public var subscribe: String? = nil
         @Named("UnsubscribeURL")
-        public var unsubscribe: String?
+        public var unsubscribe: String? = nil
         @Named("SignatureVersion")
         public var version: Version
         @Named("Signature")
         public var signature: String
         @Named("SigningCertURL")
         public var certificate: String
-
-        public init(
-            kind: Kind,
-            id: String,
-            topic: String,
-            subject: String? = nil,
-            body: String,
-            timestamp: Timestamp,
-            token: String? = nil,
-            subscribe: String? = nil,
-            unsubscribe: String? = nil,
-            version: Version,
-            signature: String,
-            certificate: String
-        ) {
-            self.kind = kind
-            self.id = id
-            self.topic = topic
-            self.subject = subject
-            self.body = body
-            self.timestamp = timestamp
-            self.token = token
-            self.subscribe = subscribe
-            self.unsubscribe = unsubscribe
-            self.version = version
-            self.signature = signature
-            self.certificate = certificate
-        }
     }
 }
 
