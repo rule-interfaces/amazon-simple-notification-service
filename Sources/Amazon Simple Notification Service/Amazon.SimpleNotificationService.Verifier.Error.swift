@@ -3,7 +3,7 @@ public import HTTP_Client
 public import TLS
 
 extension Amazon.SimpleNotificationService.Verifier {
-    public enum Error: Swift.Error, Sendable {
+    public enum Error: Swift.Error {
         case message
         case address
         case unreachable(HTTP.Client.Error)
@@ -14,3 +14,6 @@ extension Amazon.SimpleNotificationService.Verifier {
         case clock
     }
 }
+
+extension Amazon.SimpleNotificationService.Verifier.Error: Swift.Equatable {}
+extension Amazon.SimpleNotificationService.Verifier.Error: Swift.Hashable {}
