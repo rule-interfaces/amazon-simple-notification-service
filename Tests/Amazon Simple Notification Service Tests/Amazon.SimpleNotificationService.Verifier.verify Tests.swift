@@ -88,4 +88,17 @@ import Testing
         let text = try Invented.verifier(serving: [Invented.address: Array("not a certificate".utf8).map { Byte($0) }])
         await #expect(throws: Amazon.SimpleNotificationService.Verifier.Error.self) { try await text.verify(message) }
     }
+
+    @Test
+    func `a verifier given no clock has a time to check the certificate at`() async throws {
+        let verifier = Amazon.SimpleNotificationService.Verifier(
+            client: Invented.client(serving: try Invented.pages, recording: Invented.Asked()),
+            trust: TLS.Trust(anchors: [])
+        )
+        let message = try Invented.signed(Invented.notification())
+        await #expect { try await verifier.verify(message) } throws: { error in
+            guard case .untrusted = error as? Amazon.SimpleNotificationService.Verifier.Error else { return false }
+            return true
+        }
+    }
 }
