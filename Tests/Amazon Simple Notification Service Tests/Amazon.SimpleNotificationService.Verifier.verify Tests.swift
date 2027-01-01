@@ -19,6 +19,15 @@ import Testing
     }
 
     @Test
+    func `a verifier that is given no clock takes the machine's time`() async throws {
+        let verifier = Amazon.SimpleNotificationService.Verifier(
+            client: Invented.client(serving: try Invented.pages, recording: Invented.Asked()),
+            trust: try Invented.trust()
+        )
+        try await verifier.verify(try Invented.signed(Invented.notification()))
+    }
+
+    @Test
     func `a changed message is refused`() async throws {
         let verifier = try Invented.verifier()
         var changed = try Invented.signed(Invented.notification())
