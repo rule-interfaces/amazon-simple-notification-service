@@ -39,6 +39,10 @@ Module `Tagged` here has the same name as the one of pointfreeco/swift-tagged; t
 
 Module `XML` here has the same name as the one of apple/swift-mmio, and no alias is known to build both into one app.
 
+## Start
+
+`Amazon.SimpleNotificationService.Verifier(client:trust:)` takes an `HTTP.Client` and a `TLS.Trust`, such as `TLS.Trust.platform()`. `verify(_:)` fetches the signing certificate only from `sns.<region>.amazonaws.com` over HTTPS (`sns.<region>.amazonaws.com.cn` in China), fetches its issuers from the address the certificate names, checks the chain (RFC 5280) under Amazon's certificate name and then the signature, and keeps the certificates for the next message.
+
 ## Products
 
 - `Amazon Simple Notification Service` (library)
@@ -74,5 +78,3 @@ Module `XML` here has the same name as the one of apple/swift-mmio, and no alias
 ## Notice
 
 An unofficial package. Not affiliated with Amazon.
-
-`Amazon.SimpleNotificationService.Verifier(client:trust:)` takes an `HTTP.Client` and a `TLS.Trust`, such as `TLS.Trust.platform()`. `verify(_:)` fetches the signing certificate only from `sns.<region>.amazonaws.com` over HTTPS (`sns.<region>.amazonaws.com.cn` in China), fetches its issuers from the address the certificate names, checks the chain (RFC 5280) under Amazon's certificate name and then the signature, and keeps the certificates for the next message.
